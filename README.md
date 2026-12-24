@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hey all, I'm Carolyn483
 
-<!--
-**Carolyn483/Carolyn483** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Platform engineer · Java & Kotlin
 
-Here are some ideas to get you started:
+> Creating with code. Product engineer 🎸 🎧
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Off-screen
+
+- Into puzzles and film photography
+- Collecting hobbies faster than time
+
+### Quick intro
+
+- 🎯 Interested in Linux and debugging
+- 🌱 Learning Latvian and Norwegian
+- 🔭 Currently building a parser for an obscure format
+- ⚡ Into tennis
+
+### What I'm up to
+
+- 🧪 Exploring web performance
+- 📚 Learning Java and Python
+- 🔨 Building my dotfiles
